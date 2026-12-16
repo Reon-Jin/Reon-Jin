@@ -1,25 +1,23 @@
-# Reon Jin
+<img src="https://raw.githubusercontent.com/Reon-Jin/Reon-Jin/main/assets/branches.svg" width="100%" alt="Reon Jin — Agent systems · Computer vision">
 
-I build tools for coding agents. I’m interested in what a system has to remember when the conversation ends.
+### [JYY-Code](https://github.com/Reon-Jin/JYY-Code) &nbsp; / &nbsp; Multi-agent coding runtime
 
-### [JYY-Code](https://github.com/Reon-Jin/JYY-Code)　·　TypeScript / Bun
+I built JYY-Code to let coding agents work in parallel, recover from interruptions, and merge only reviewed changes.
 
-Two agents finish their patches. A reviewer rejects one. The session dies before either patch is merged.
+| Runtime | Implementation |
+| :--- | :--- |
+| **Isolation** | Each agent edits its own Git worktree. |
+| **Coordination** | A shared blackboard wakes agents on new events. Each reader tracks its own position. |
+| **Recovery** | Persisted task state lets a new session resume unfinished work. |
 
-**What should happen on restart?**
+[Desktop releases](https://github.com/Reon-Jin/JYY-Code/releases) &nbsp; · &nbsp; [Architecture](https://github.com/Reon-Jin/JYY-Code#architecture-at-a-glance) &nbsp; · &nbsp; `npm install -g jyycode-ai`
 
-The approved patch should still be waiting to merge. The other agent should get the reviewer’s feedback. Neither should have to reconstruct the plan from a transcript.
+### [Fine-grained recognition](https://github.com/Reon-Jin/Fine-Grained-Recognition) &nbsp; / &nbsp; Computer vision
 
-That’s the design behind JYY-Code. Each agent works in an isolated workspace. A shared blackboard records updates, and each reader tracks its own position. The runtime keeps review and merge separate, so “done” has a precise meaning.
+**National First Prize · Team Lead** &nbsp; — &nbsp; 7th Global Campus AI Algorithm Elite Competition
 
-[Read the design](https://github.com/Reon-Jin/JYY-Code#readme)　·　[中文文档](https://github.com/Reon-Jin/JYY-Code/blob/main/README-zh.md)
-
-### Other work
-
-- [Fine-grained recognition](https://github.com/Reon-Jin/Fine-Grained-Recognition)　How much can a classifier learn from web images when their labels are unreliable? I use channel attention and three classification heads to study that question.
-- [Market data pipeline](https://github.com/Reon-Jin/stock_prediction)　I turn prices, company filings and news into training samples, then trace predictions back to the data behind them.
-- [JYY-UI](https://github.com/Reon-Jin/JYY-UI)　A personal archive of interface designs.
+I adapted PNP for noisy web labels using EfficientNetV2-L, channel attention and an ensemble of three classifier heads.
 
 ---
 
-**一个还在想的问题**　如果上下文只够保留一条记录，应该留下当时的结论，还是那条足以推翻它的证据？
+[Market data & ML pipeline](https://github.com/Reon-Jin/stock_prediction) &nbsp; · &nbsp; [UI archive](https://github.com/Reon-Jin/JYY-UI)
