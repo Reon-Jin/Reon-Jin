@@ -1,14 +1,37 @@
-<img src="https://raw.githubusercontent.com/Reon-Jin/Reon-Jin/main/assets/latent.svg" width="100%" alt="Reon Jin · Agents and representation learning">
+# Reon Jin
+
+I build multi-agent systems and study how models use limited context and representation space.
 
 ### Questions I keep coming back to
 
-**Memory**　What can an agent forget without changing its next decision?
+<img src="https://raw.githubusercontent.com/Reon-Jin/Reon-Jin/main/assets/questions.svg" width="100%" alt="What can an agent forget without changing its next decision? When do two agents outperform one on the same token budget? Can a model reshape its embedding space during training to use more of it?">
 
-**Coordination**　When do two agents outperform one on the same token budget?
+<details>
+<summary><b>How I’d test these ideas</b></summary>
 
-**Geometry**　Can a model reshape its embedding space during training to use more of it?
+**Memory** · What can an agent forget without changing its next decision?
 
-**Work**　When AI turns eight hours of work into two, who gets the other six?
+Replay the same decision with parts of the history removed. Track both the next tool call and the final outcome.
+
+**Coordination** · When do two agents outperform one on the same token budget?
+
+Give one agent and a pair the same tasks. Count coordination and review tokens against the shared budget, then compare pass rates.
+
+**Geometry** · Can a model reshape its embedding space during training to use more of it?
+
+Compare a learned transformation with a fixed whitening baseline. Track effective rank alongside downstream accuracy to see whether using more dimensions helps.
+
+</details>
+
+<details>
+<summary><b>Background &amp; selected awards</b></summary>
+
+Artificial Intelligence · Soochow University
+
+- **National First Prize** · 7th Global Campus AI Algorithm Elite Competition · Team lead · [Fine-grained recognition](https://github.com/Reon-Jin/Fine-Grained-Recognition)
+- **National Second Prize** · China Software Cup · Team lead
+
+</details>
 
 ---
 
