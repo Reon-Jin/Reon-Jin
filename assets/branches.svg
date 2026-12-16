@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 200" width="1000" height="200">
+<title>Reon Jin — AI systems engineer. Parallel worktrees converge at review.</title>
+<defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1" fill="#354251"/></pattern></defs>
+<rect width="1000" height="200" rx="16" fill="#10151d"/>
+<rect x="440" width="550" height="200" fill="url(#grid)"/>
+<g font-family="Arial,Helvetica,sans-serif"><text x="42" y="108" font-size="74" letter-spacing="-3" font-weight="700" fill="#f6f6ef">Reon Jin</text>
+<text x="46" y="151" font-size="22" fill="#b2c2d4">Agent systems  ·  Computer vision</text></g>
+<g stroke-width="3" fill="none"><path d="M490 100H950" stroke="#8397ae"/>
+<path d="M550 100 C610 100 590 40 650 40 H770 C830 40 810 100 870 100" stroke="#67e8cb"/><path d="M550 100 C610 100 590 160 650 160 H770 C830 160 810 100 870 100" stroke="#a99aff"/></g>
+<circle cx="490" cy="100" r="8" fill="#10151d" stroke="#dee8f2" stroke-width="3"/><circle cx="550" cy="100" r="8" fill="#10151d" stroke="#dee8f2" stroke-width="3"/><circle cx="650" cy="40" r="8" fill="#10151d" stroke="#67e8cb" stroke-width="3"/><circle cx="770" cy="40" r="8" fill="#10151d" stroke="#67e8cb" stroke-width="3"/><circle cx="710" cy="100" r="8" fill="#10151d" stroke="#dee8f2" stroke-width="3"/><circle cx="650" cy="160" r="8" fill="#10151d" stroke="#a99aff" stroke-width="3"/><circle cx="770" cy="160" r="8" fill="#10151d" stroke="#a99aff" stroke-width="3"/><circle cx="870" cy="100" r="8" fill="#10151d" stroke="#dee8f2" stroke-width="3"/><circle cx="950" cy="100" r="8" fill="#ffb474" stroke="#ffb474" stroke-width="3"/>
+</svg>
